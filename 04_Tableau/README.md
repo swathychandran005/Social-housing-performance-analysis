@@ -1,5 +1,6 @@
 # Tableau Dashboard
 This folder contains the Tableau visualisation and dashboard for the local housing project.
+Tableau public link:https://public.tableau.com/views/SocialHousing_17986592326470/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 Dashboard features:
 1. Total properties
